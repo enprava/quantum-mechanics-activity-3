@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper,spanish]{book}
+\usepackage{estilo_unir-1}
+\hypersetup{
+	colorlinks   = true, %Colours links instead of ugly boxes
+	urlcolor     = blue, %Colour for external hyperlinks
+	linkcolor    = black, %Colour of internal links
+	citecolor   = red %Colour of citations
+}
+\usepackage[nottoc]{tocbibind}
+\usepackage{float}
+
+%---------------------------
+%título de la asignatura, trabajo y autor
+%---------------------------
+\subject{Mecánica Cuántica}
+\title{Desarrollo de la mecánica cuántica a lo largo del siglo XX y XXI}
+\author{Enrique Prada Vázquez}
+\profesor{Rodrigo Gil-Merino y Rubio}
+\date{11/06/2026}
+
+%---------------------------
+%marges
+%---------------------------
+%\usepackage[margin=1.9cm]{geometry}
+%---------------------------
+%---------------------------
+%---------------------------
+%---------------------------
+\begin{document}
+\renewcommand{\listfigurename}{Índice de figuras}
+\renewcommand{\listtablename}{Índice de tablas}
+\renewcommand{\contentsname}{Índice de contenidos}
+\renewcommand{\figurename}{Figura}
+\renewcommand{\tablename}{Tabla}
+
+\maketitle
+\frontmatter
+\input{frontmatter/indices}
+\input{frontmatter/resumen}
+\input{frontmatter/abstract}
+
+\mainmatter
+\input{capitulos/introduccion}
+\input{capitulos/motivacion}
+\input{capitulos/estructura}
+\input{capitulos/contexto}
+\input{capitulos/objetivos}
+\input{capitulos/desarrollo}
+\input{capitulos/conclusiones}
+
+\input{bibliografia}
+
+\appendix
+\input{apendices}
+
+\end{document}
