@@ -1,11 +1,65 @@
 \section{Formalización de la mecánica cuántica}
 
-En esta sección se debe describir cómo la teoría cuántica pasó de ser un conjunto de hipótesis a convertirse en un marco matemático general. La exposición puede ser esquemática, pero debe mostrar la conexión entre los principios y sus consecuencias físicas.
+Entre 1924 y 1927, la teoría cuántica dejó de ser un conjunto de reglas aplicadas a problemas particulares y se convirtió en un marco matemático general para describir sistemas microscópicos. Este proceso incorporó la dualidad onda-corpúsculo de de Broglie, la mecánica matricial de Heisenberg, la mecánica ondulatoria de Schrödinger, la interpretación probabilística de Born y el principio de incertidumbre \citep{debroglie1924,heisenberg1925,schrodinger1926,born1926,heisenberg1927}. La importancia de esta etapa es que sustituyó la imagen clásica de trayectorias definidas por una descripción basada en estados, operadores, probabilidades y valores observables.
 
-\begin{itemize}
-	\item Dualidad onda-corpúsculo: presentar la longitud de onda de de Broglie, $\lambda=h/p$.
-	\item Mecánica matricial y mecánica ondulatoria: comparar las aportaciones de Heisenberg y Schrödinger.
-	\item Ecuación de Schrödinger: incluir su forma dependiente del tiempo, $i\hbar\frac{\partial}{\partial t}\Psi=\hat{H}\Psi$.
-	\item Principio de incertidumbre: explicar el significado físico de $\Delta x\Delta p\geq \hbar/2$.
-	\item Interpretación probabilística: relacionar la función de onda con la probabilidad de encontrar un sistema en un estado determinado.
-\end{itemize}
+\subsection{Dualidad onda-corpúsculo}
+
+Louis de Broglie propuso en 1924 que la dualidad observada en la luz debía extenderse también a la materia \citep{debroglie1924}. Si la radiación podía comportarse como onda y como partícula, entonces partículas materiales como los electrones también podían tener propiedades ondulatorias. La relación fundamental propuesta fue
+\begin{equation}
+	\lambda=\frac{h}{p},
+\end{equation}
+donde $\lambda$ es la longitud de onda asociada a la partícula, $h$ es la constante de Planck y $p$ es su momento lineal. Esta hipótesis conectaba una magnitud ondulatoria con una magnitud mecánica y, por tanto, rompía la separación clásica entre ondas y partículas.
+
+La propuesta de de Broglie permitió reinterpretar la cuantización de las órbitas del modelo de Bohr: solo serían estables aquellas órbitas en las que la onda asociada al electrón encajara consigo misma de forma estacionaria. Aunque esta imagen todavía era semiclasica, anticipó la necesidad de describir el estado de una partícula mediante una función de onda y no mediante una trayectoria definida \citep{jammer1989}.
+
+\subsection{Mecánica matricial de Heisenberg}
+
+En 1925, Werner Heisenberg formuló una mecánica cuántica basada únicamente en magnitudes observables, como frecuencias e intensidades espectrales \citep{heisenberg1925}. En lugar de describir la posición y la velocidad de un electrón como funciones continuas del tiempo, su teoría organizaba las cantidades físicas en tablas de transición entre estados. Max Born y Pascual Jordan reconocieron que esas tablas tenían la estructura matemática de matrices, lo que condujo a la llamada mecánica matricial \citep{bornjordan1925}.
+
+La característica más importante de este formalismo era que el producto de dos magnitudes físicas no era necesariamente conmutativo. Para la posición $\hat{x}$ y el momento $\hat{p}$, la relación fundamental se expresa como
+\begin{equation}
+	[\hat{x},\hat{p}]=\hat{x}\hat{p}-\hat{p}\hat{x}=i\hbar.
+\end{equation}
+Esta no conmutatividad no era un detalle técnico, sino una señal de que la física microscópica no podía conservar intactas las nociones clásicas de posición y momento simultáneamente definidos.
+
+\subsection{Mecánica ondulatoria de Schrödinger}
+
+En 1926, Erwin Schrödinger desarrolló una formulación alternativa basada en funciones de onda \citep{schrodinger1926}. En esta mecánica ondulatoria, el estado de un sistema se representa mediante una función $\Psi$, cuya evolución temporal está determinada por una ecuación diferencial. En su forma dependiente del tiempo, la ecuación puede escribirse como
+\begin{equation}
+	i\hbar\frac{\partial}{\partial t}\Psi=\hat{H}\Psi,
+\end{equation}
+donde $\hat{H}$ es el operador hamiltoniano, asociado a la energía total del sistema. Para problemas estacionarios, se obtiene la forma independiente del tiempo,
+\begin{equation}
+	\hat{H}\psi=E\psi.
+\end{equation}
+Esta formulación permitió calcular niveles de energía y estados permitidos mediante métodos ondulatorios, lo que ofrecía una herramienta matemática muy potente para estudiar átomos y moléculas.
+
+Poco después se demostró que la mecánica matricial y la mecánica ondulatoria eran formulaciones equivalentes de una misma teoría física \citep{schrodinger1926_equivalence,dirac1930}. Esta equivalencia fue decisiva porque mostró que la mecánica cuántica no dependía de una representación concreta: podía expresarse mediante matrices, funciones de onda u operadores abstractos.
+
+\subsection{Interpretación probabilística de Born}
+
+La función de onda no se interpreta directamente como una onda material ordinaria. En 1926, Max Born propuso que $|\Psi|^2$ debía interpretarse como una densidad de probabilidad \citep{born1926}. Si una partícula está descrita por una función de onda $\Psi(x,t)$, entonces
+\begin{equation}
+	|\Psi(x,t)|^2\,dx
+\end{equation}
+representa la probabilidad de encontrarla entre $x$ y $x+dx$ en el instante $t$. Esta interpretación introdujo un cambio conceptual profundo: la teoría no predice, en general, el resultado individual de una medida, sino la distribución estadística de resultados posibles.
+
+La normalización de la función de onda expresa que la partícula debe encontrarse en algún punto del espacio considerado:
+\begin{equation}
+	\int |\Psi(x,t)|^2\,dx=1.
+\end{equation}
+Así, la mecánica cuántica mantiene una estructura matemática determinista para la evolución de $\Psi$, pero ofrece predicciones probabilísticas para los resultados de medición.
+
+\subsection{Principio de incertidumbre}
+
+En 1927, Heisenberg formuló el principio de incertidumbre, según el cual existen pares de magnitudes conjugadas que no pueden conocerse simultáneamente con precisión arbitraria \citep{heisenberg1927}. Para posición y momento, la relación más conocida es
+\begin{equation}
+	\Delta x\Delta p\geq \frac{\hbar}{2}.
+\end{equation}
+Esta desigualdad no expresa una limitación técnica de los instrumentos, sino una propiedad estructural de la teoría. Está relacionada con la no conmutatividad de los operadores correspondientes y con la naturaleza ondulatoria de los estados cuánticos.
+
+El principio de incertidumbre transformó la interpretación física de la teoría. En la mecánica clásica, una partícula puede tener posición y momento definidos al mismo tiempo, aunque el observador no los conozca. En la mecánica cuántica, la teoría impide asignar simultáneamente valores perfectamente definidos a ciertos pares de observables antes de la medición \citep{heisenberg1927,dirac1930}.
+
+\subsection{Balance de la formalización}
+
+La formalización de la mecánica cuántica estableció un lenguaje nuevo para la física microscópica. La dualidad onda-corpúsculo justificó asociar ondas a partículas materiales; la mecánica matricial introdujo operadores no conmutativos; la mecánica ondulatoria proporcionó una ecuación de evolución para la función de onda; la interpretación de Born vinculó esa función con probabilidades; y el principio de incertidumbre mostró los límites de las variables clásicas \citep{debroglie1924,heisenberg1925,schrodinger1926,born1926,heisenberg1927}. Con estos elementos, la teoría cuántica se convirtió en un marco general capaz de explicar y predecir fenómenos atómicos, moleculares y, posteriormente, nucleares y tecnológicos.
