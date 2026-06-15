@@ -1,10 +1,10 @@
-\section{Computación cuántica y desarrollos del siglo XXI}
+\section{Computación cuántica en el siglo XXI}
 
-La computación cuántica es una de las aplicaciones más recientes de la mecánica cuántica. Su objetivo no es solo construir ordenadores más pequeños, sino utilizar propiedades específicamente cuánticas ---como la superposición, el entrelazamiento y la interferencia--- para procesar información de una forma distinta a la computación clásica \citep{feynman1982,deutsch1985,nielsen2010}. Esta idea adquirió especial relevancia al demostrarse que ciertos problemas, como la factorización de enteros o la simulación de sistemas cuánticos, podían abordarse de forma más eficiente mediante algoritmos cuánticos \citep{shor1994,lloyd1996}.
+La computación cuántica es una de las aplicaciones más recientes de la mecánica cuántica. Su objetivo no es construir ordenadores simplemente más pequeños, sino utilizar propiedades específicamente cuánticas, como la superposición, el entrelazamiento y la interferencia, para procesar información de una forma distinta a la computación clásica \citep{feynman1982,deutsch1985}. Esta idea adquirió especial relevancia cuando \cite{shor1994} mostró que la factorización de enteros podía abordarse eficientemente con un algoritmo cuántico, y cuando \cite{lloyd1996} demostró que ciertos sistemas cuánticos podían simularse de forma eficiente mediante ordenadores cuánticos.
 
-\subsection{Cúbit, superposición y entrelazamiento}
+\subsection{Cúbits, superposición y entrelazamiento}
 
-La unidad básica de información clásica es el bit, que solo puede tomar los valores 0 o 1. En cambio, la unidad básica de información cuántica es el cúbit, que puede encontrarse en una superposición de los estados base $\ket{0}$ y $\ket{1}$ \citep{nielsen2010}. De forma general, un cúbit se escribe como
+La unidad básica de información clásica es el bit, que solo puede tomar los valores 0 o 1. En cambio, la unidad básica de información cuántica es el cúbit, que puede encontrarse en una superposición de los estados base $\ket{0}$ y $\ket{1}$ dentro del modelo de computación cuántica universal propuesto por \cite{deutsch1985}. De forma general, un cúbit se escribe como
 \begin{equation}
 	\ket{\psi}=\alpha\ket{0}+\beta\ket{1},
 	\qquad |\alpha|^2+|\beta|^2=1,
@@ -19,42 +19,42 @@ Este tipo de correlación no tiene equivalente clásico directo y constituye un 
 
 \subsection{Puertas cuánticas y circuitos cuánticos}
 
-Un ordenador cuántico manipula cúbits mediante puertas cuánticas, que son transformaciones unitarias. Mientras que las puertas clásicas actúan sobre bits definidos, las puertas cuánticas modifican amplitudes de probabilidad y pueden generar interferencia entre diferentes caminos computacionales \citep{deutsch1985,nielsen2010}. Por ejemplo, la puerta de Hadamard transforma un estado base en una superposición:
+Un ordenador cuántico manipula cúbits mediante puertas cuánticas, que son transformaciones unitarias. Mientras que las puertas clásicas actúan sobre bits definidos, las puertas cuánticas modifican amplitudes de probabilidad y pueden generar interferencia entre diferentes caminos computacionales, como planteó \cite{deutsch1985}. Por ejemplo, la puerta de Hadamard transforma un estado base en una superposición:
 \begin{equation}
 	H\ket{0}=\frac{\ket{0}+\ket{1}}{\sqrt{2}}, \qquad
 	H\ket{1}=\frac{\ket{0}-\ket{1}}{\sqrt{2}}.
 \end{equation}
 
-Los circuitos cuánticos se construyen combinando puertas de un cúbit con puertas de dos cúbits, como CNOT. Estas últimas permiten generar entrelazamiento y, por tanto, correlaciones cuánticas entre registros. El resultado de un algoritmo cuántico no se obtiene simplemente por explorar todas las posibilidades en paralelo, sino por diseñar interferencias que aumenten la probabilidad de medir respuestas correctas y reduzcan la de respuestas incorrectas \citep{nielsen2010}.
+Los circuitos cuánticos se construyen combinando puertas de un cúbit con puertas de dos cúbits, como CNOT. Estas últimas permiten generar entrelazamiento y, por tanto, correlaciones cuánticas entre registros. El resultado de un algoritmo cuántico no se obtiene simplemente por explorar todas las posibilidades en paralelo, sino por diseñar interferencias que aumenten la probabilidad de medir respuestas correctas y reduzcan la de respuestas incorrectas.
 
 \subsection{Algoritmos representativos}
 
-El algoritmo de Shor, propuesto en 1994, mostró que un ordenador cuántico ideal podría factorizar enteros y calcular logaritmos discretos de forma eficiente \citep{shor1994}. Su importancia no es solo matemática, sino también criptográfica, porque muchos sistemas de cifrado de clave pública se basan en la dificultad clásica de esos problemas. La complejidad eficiente del algoritmo de Shor reveló que la computación cuántica podía tener consecuencias prácticas profundas para la seguridad de la información.
+\cite{shor1994} mostró que un ordenador cuántico ideal podría factorizar enteros y calcular logaritmos discretos de forma eficiente. Su importancia no es solo matemática, sino también criptográfica, porque muchos sistemas de cifrado de clave pública se basan en la dificultad clásica de esos problemas. La complejidad eficiente del algoritmo de Shor reveló que la computación cuántica podía tener consecuencias prácticas profundas para la seguridad de la información.
 
-Otro algoritmo fundamental es el de Grover, que permite buscar un elemento marcado en una base de datos no estructurada con una aceleración cuadrática respecto a la búsqueda clásica \citep{grover1996}. Si una búsqueda clásica requiere del orden de $N$ consultas, el algoritmo de Grover necesita del orden de
+Otro algoritmo fundamental es el de \cite{grover1996}, que permite buscar un elemento marcado en una base de datos no estructurada con una aceleración cuadrática respecto a la búsqueda clásica. Si una búsqueda clásica requiere del orden de $N$ consultas, el algoritmo de Grover necesita del orden de
 \begin{equation}
 	O\left(\sqrt{N}\right)
 \end{equation}
 consultas. Aunque esta mejora no es exponencial, es relevante porque se aplica a una clase amplia de problemas de búsqueda y optimización.
 
-La simulación cuántica es otra aplicación central. Richard Feynman argumentó que los sistemas cuánticos son difíciles de simular eficientemente con ordenadores clásicos, y propuso utilizar sistemas cuánticos controlados para estudiarlos \citep{feynman1982}. Seth Lloyd mostró posteriormente que un ordenador cuántico universal podía simular eficientemente ciertos sistemas cuánticos locales \citep{lloyd1996}. Esta línea conecta directamente con química cuántica, ciencia de materiales y diseño de nuevos fármacos.
+La simulación cuántica es otra aplicación central. \cite{feynman1982} argumentó que los sistemas cuánticos son difíciles de simular eficientemente con ordenadores clásicos y propuso utilizar sistemas cuánticos controlados para estudiarlos. Posteriormente, \cite{lloyd1996} mostró que un ordenador cuántico universal podía simular eficientemente ciertos sistemas cuánticos locales. Esta línea conecta directamente con química cuántica, ciencia de materiales y diseño de nuevos fármacos.
 
 \subsection{Desarrollos del siglo XXI}
 
-Durante el siglo XXI, la computación cuántica pasó de ser una propuesta fundamentalmente teórica a convertirse en un campo experimental e industrial. Se han desarrollado plataformas basadas en circuitos superconductores, iones atrapados, fotones, espines en sólidos y átomos neutros. Cada plataforma intenta implementar cúbits controlables, puertas de alta fidelidad, lectura eficiente y aislamiento frente al entorno \citep{ladd2010}.
+Durante el siglo XXI, la computación cuántica pasó de ser una propuesta fundamentalmente teórica a convertirse en un campo experimental e industrial. Se han desarrollado plataformas basadas en circuitos superconductores, iones atrapados, fotones, espines en sólidos y átomos neutros. Cada plataforma intenta implementar cúbits escalables, inicialización, puertas universales, tiempos de coherencia suficientes, lectura eficiente y comunicación entre cúbits según los criterios formulados por DiVincenzo \citep{divincenzo2000}.
 
 Un hito importante fue la demostración de tareas de muestreo cuántico difíciles de reproducir con métodos clásicos convencionales. En 2019, un procesador superconductor realizó una tarea específica de muestreo aleatorio de circuitos, presentada como una demostración de ventaja computacional cuántica para ese problema concreto \citep{arute2019}. Este tipo de resultado no implica todavía un ordenador cuántico universal útil para cualquier tarea, pero sí muestra el progreso experimental hacia dispositivos capaces de explorar regímenes difíciles para la computación clásica.
 
-Preskill denominó NISQ a la etapa de dispositivos cuánticos ruidosos de escala intermedia, caracterizada por procesadores con decenas o cientos de cúbits físicos, pero sin corrección de errores completa \citep{preskill2018}. En esta etapa se investigan algoritmos variacionales, simulaciones de sistemas cuánticos pequeños y métodos híbridos clásico-cuánticos. Sin embargo, la utilidad práctica general sigue limitada por el ruido, la decoherencia y los errores acumulados en las puertas.
+\cite{preskill2018} denominó NISQ a la etapa de dispositivos cuánticos ruidosos de escala intermedia, caracterizada por procesadores con decenas o cientos de cúbits físicos, pero sin corrección de errores completa. En esta etapa se investigan algoritmos variacionales, simulaciones de sistemas cuánticos pequeños y métodos híbridos clásico-cuánticos. Sin embargo, su utilidad práctica general sigue limitada por el ruido, la decoherencia y los errores acumulados en las puertas.
 
 \subsection{Retos: decoherencia, corrección de errores y escalabilidad}
 
 El principal obstáculo para construir ordenadores cuánticos universales es que los estados cuánticos son frágiles. La interacción no controlada con el entorno produce decoherencia, es decir, pérdida de las fases relativas que permiten la interferencia cuántica. Además, las puertas cuánticas y las medidas presentan errores experimentales que se acumulan durante los cálculos.
 
-La corrección cuántica de errores aborda este problema codificando un cúbit lógico en varios cúbits físicos. A diferencia de la corrección clásica, no se puede copiar un estado cuántico arbitrario debido al teorema de no clonación \citep{wootters1982}. Por ello, los códigos cuánticos deben detectar y corregir errores sin medir directamente la información cuántica protegida. El código de Shor demostró que esta protección era posible en principio \citep{shor1995}, y el teorema del umbral estableció que la computación cuántica tolerante a fallos es posible si las tasas de error se mantienen por debajo de ciertos valores \citep{aharonov1997}.
+La corrección cuántica de errores aborda este problema codificando un cúbit lógico en varios cúbits físicos. A diferencia de la corrección clásica, no se puede copiar un estado cuántico arbitrario debido al teorema de no clonación, formulado de forma independiente por \cite{wootters1982} y \cite{dieks1982}. Por ello, los códigos cuánticos deben detectar y corregir errores sin medir directamente la información cuántica protegida. \cite{shor1995} demostró que esta protección era posible en principio; poco después, \cite{steane1996} y \cite{calderbankshor1996} formularon familias de códigos que generalizaron esta idea. El teorema del umbral estableció que la computación cuántica tolerante a fallos es posible si las tasas de error se mantienen por debajo de ciertos valores \citep{aharonov1997}.
 
 La escalabilidad sigue siendo el gran desafío. Un ordenador cuántico útil para aplicaciones amplias requerirá muchos cúbits lógicos, y cada cúbit lógico puede necesitar numerosos cúbits físicos para corregir errores. Por tanto, el desarrollo futuro depende tanto de avances físicos ---mejores materiales, control, criogenia o trampas--- como de avances en algoritmos, códigos de corrección y arquitecturas de computación \citep{preskill2018}.
 
-\subsection{Balance de la computación cuántica}
+\subsection{Síntesis de la computación cuántica}
 
-La computación cuántica representa una nueva etapa en la historia de la mecánica cuántica: no solo utiliza la teoría para explicar la naturaleza, sino que convierte sus principios en recursos tecnológicos. La superposición permite representar amplitudes, el entrelazamiento genera correlaciones no clásicas, la interferencia permite favorecer resultados deseados y la corrección de errores busca proteger la información frente al ruido \citep{nielsen2010,preskill2018}. Aunque todavía existen obstáculos importantes, la computación cuántica ha cambiado la forma de entender la relación entre física, información y complejidad computacional.
+La computación cuántica representa una nueva etapa en la historia de la mecánica cuántica: no solo utiliza la teoría para explicar la naturaleza, sino que convierte sus principios en recursos tecnológicos. \cite{deutsch1985} incorporó la superposición y la interferencia al modelo de computación cuántica universal, mientras que \cite{shor1995} mostró que los estados cuánticos podían protegerse frente al ruido sin copiar información cuántica arbitraria, una limitación establecida por \cite{wootters1982} y \cite{dieks1982}. Aunque todavía existen obstáculos importantes, la computación cuántica ha cambiado la forma de entender la relación entre física, información y complejidad computacional.
